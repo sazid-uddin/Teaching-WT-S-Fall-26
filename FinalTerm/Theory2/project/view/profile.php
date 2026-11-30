@@ -35,5 +35,6 @@
 			<br>
 			<input type="submit" value="Update Profile">
 		</form>
+	<a href="../controller/themeController.php?currentPage=profile">Switch to dark mode</a>
 	</body>
 </html>
