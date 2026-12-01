@@ -37,6 +37,7 @@
 - [Theory 1 - Nov 22](FinalTerm/Theory1/README.md)
 - [Lab 2 - Nov 24](FinalTerm/Lab2/README.md)
 - [Theory 2 - Nov 29](FinalTerm/Theory2/README.md)
+- [Lab 3 - Dec 1](FinalTerm/Lab3/README.md)
 
 ---
 Course Slides and Materials: Check the link in the notice on AIUB Portal
