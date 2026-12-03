@@ -31,6 +31,8 @@
 - Lab 4 - Oct 20 (Holiday due to Durga Puja)
 - Theory 5 - Oct 25 (Makeup scheduled taken on [Thu 29th Oct](Midterm/TheoryMakeup/README.md))
 - [Lab 5 - Oct 27](Midterm/Lab5/README.md)
+- [Theory 6 - Nov 1](Midterm/Theory6/README.md)
+- Lab 6 - Nov 3 (Missed. Makeup Taken on [Thu Dec 3](FinalTerm/MakeupLab/README.md))
 
 #### Class Registry - Final Term
 - [Lab 1 - Nov 17](FinalTerm/Lab1/README.md)
